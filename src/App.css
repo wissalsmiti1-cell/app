@@ -1,0 +1,107 @@
+/* Full page background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://img.freepik.com/free-photo/abstract-background-light-steel-blue-wallpaper-image_53876-102530.jpg?semt=ais_hybrid&w=740&q=80");
+  
+  background-size: cover;
+  background-position: center;
+  font-family: 'Georgia', serif;
+}
+
+/* Main app wrapper */
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Card styling */
+.card {
+  border: none !important;
+  border-radius: 25px !important;
+  overflow: hidden;
+  width: 20rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  transition: 0.4s;
+
+  animation: fadeIn 1s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+/* Image */
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Title */
+.card-title {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color:  #f29bc3 !important;
+  text-align: center;
+}
+
+/* Text */
+.card-text {
+  color: #f6c606 !important;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* Price or important text */
+.card-text p:last-child {
+  color: #0171a9;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Button centered */
+button {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 15px auto;
+  width: 70%;
+  padding: 10px;
+  
+  background-color: #f29bc3 !important;
+  border: none !important;
+  border-radius: 50px !important;
+
+  font-weight: bold;
+  font-size: 1rem;
+
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ee5192 !important;
+  transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
